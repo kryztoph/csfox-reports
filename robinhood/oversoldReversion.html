@@ -9,15 +9,10 @@
 </head>
 <body>
 <h1>Oversold Reversion</h1>
-<ul>
-<li><strong>Generated:</strong> 2026-12-03 11:31:56 EST (America/New_York)</li>
-<li><strong>Live-data note:</strong> This report reflects live Robinhood scan results computed at run time. Results can change on subsequent runs.</li>
-<li><strong>Scan ID:</strong> <code>21c87468-513d-4b7f-a10f-46bada9ae605</code></li>
-<li><strong>Criteria:</strong> US stocks; daily 14-period RSI below 30; daily 30-period relative volume greater than 1; last price greater than $5.</li>
-<li><strong>Returned sort order:</strong> Market cap descending (live provider order).</li>
-<li><strong>Payload status:</strong> Complete; 3 rows returned for 3 total matching instruments.</li>
-</ul>
-<p><strong>Total matching instruments:</strong> <strong>3</strong></p>
+<p><strong>Generated:</strong> 2026-12-03 12:32 EST (America/New_York)</p>
+<p><strong>Data status:</strong> Live data computed when the scan ran. Values reflect this snapshot and may change on subsequent runs.</p>
+<p><strong>Scan ID:</strong> <code>21c87468-513d-4b7f-a10f-46bada9ae605</code> <strong>Criteria:</strong> US stocks; daily 14-period RSI &lt; 30; daily 30-period relative volume &gt; 1; last price &gt; $5. <strong>Sort order:</strong> Market cap descending (as returned by Robinhood).</p>
+<p><strong>Total matching instruments:</strong> 6 <strong>Rows available:</strong> 6 <strong>Payload status:</strong> Complete for the reported total; no truncation indicated.</p>
 <div class="table-wrap"><table><thead><tr>
 <th>Symbol</th>
 <th>Name</th>
@@ -29,38 +24,69 @@
 <th>Relative Volume</th>
 </tr></thead><tbody>
 <tr>
+<td><a href="https://finviz.com/stock?t=RSI&amp;p=d">RSI</a></td>
+<td>Rush Street Interactive</td>
+<td>12.88</td>
+<td>28.379692113971288</td>
+<td>17.63%</td>
+<td>1.258503888e+09</td>
+<td>3.269679203372e+06</td>
+<td>1.061021872084212x</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=AVBC&amp;p=d">AVBC</a></td>
+<td>Avidia Bancorp</td>
+<td>20.82</td>
+<td>27.727091823234232</td>
+<td>0.43%</td>
+<td>3.72840057e+08</td>
+<td>93688.037698</td>
+<td>1.2643903397908096x</td>
+</tr>
+<tr>
 <td><a href="https://finviz.com/stock?t=SVIV&amp;p=d">SVIV</a></td>
 <td>Spring Valley Acquisition Corp IV</td>
-<td>$10.08</td>
-<td>29.91</td>
-<td>+0.35%</td>
-<td>$308.05M</td>
-<td>110,308</td>
-<td>4.26x</td>
+<td>10.08</td>
+<td>29.910174356241683</td>
+<td>0.35%</td>
+<td>3.0804667e+08</td>
+<td>110308</td>
+<td>4.258831705339563x</td>
 </tr>
 <tr>
 <td><a href="https://finviz.com/stock?t=WLCO&amp;p=d">WLCO</a></td>
 <td>Wilco 63 Corporation Class A</td>
-<td>$9.86</td>
-<td>24.98</td>
+<td>9.86</td>
+<td>24.979313322870922</td>
 <td>-0.40%</td>
-<td>$284.63M</td>
-<td>102,119</td>
-<td>276.00x</td>
+<td>2.84625e+08</td>
+<td>102122</td>
+<td>276.0054054054054x</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=PALO&amp;p=d">PALO</a></td>
+<td>Paloma Acquisition Corp I</td>
+<td>10.04</td>
+<td>19.288750931289172</td>
+<td>-0.10%</td>
+<td>2.11969575e+08</td>
+<td>36727.8406</td>
+<td>18.6848370475005x</td>
 </tr>
 <tr>
 <td><a href="https://finviz.com/stock?t=FNWB&amp;p=d">FNWB</a></td>
 <td>First Northwest Bank</td>
-<td>$8.52</td>
-<td>26.87</td>
-<td>-3.73%</td>
-<td>$84.15M</td>
-<td>30,745.398</td>
-<td>1.18x</td>
+<td>8.51</td>
+<td>26.870775427401327</td>
+<td>-3.84%</td>
+<td>8.4147614e+07</td>
+<td>41202.398</td>
+<td>1.5825985228547113x</td>
 </tr>
 </tbody></table></div>
-<p><strong>Interpretation:</strong> All three matches satisfy the scan's oversold RSI and elevated relative-volume conditions. The results include modest and negative daily price changes, with relative volume varying substantially across the instruments. This is an informational snapshot, not a forecast or recommendation.</p>
-<p><strong>Disclaimer:</strong> No trading actions were taken. This report is not investment advice; perform independent research and risk assessment before making any decision.</p>
+<h2>Interpretation</h2>
+<p>The scan returned six stocks with daily RSI below 30 and above-average daily relative volume, indicating concurrently weak momentum and elevated activity relative to the 30-period volume average. The returned list is informational and is not a forecast or recommendation.</p>
+<p><strong>No trading actions were taken. This report is not investment advice.</strong></p>
 <footer><a href="index.html">Robinhood report index</a> · Generated from the local Markdown report. Informational only; no trading actions.</footer>
 </body>
 </html>
