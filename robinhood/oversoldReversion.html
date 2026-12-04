@@ -9,15 +9,10 @@
 </head>
 <body>
 <h1>Oversold Reversion</h1>
-<p><strong>Generated:</strong> 2026-12-04 14:21:55 EST (-0500), America/New_York <strong>Data:</strong> Live results computed when the saved scan ran; values may change on subsequent runs.</p>
-<h2>Scan</h2>
-<ul>
-<li><strong>Scan ID:</strong> <code>21c87468-513d-4b7f-a10f-46bada9ae605</code></li>
-<li><strong>Criteria:</strong> US stocks; daily 14-period RSI below 30; daily 30-period relative volume greater than 1; last price greater than $5.</li>
-<li><strong>Returned sort order:</strong> Market cap descending.</li>
-<li><strong>Total matching instruments:</strong> <strong>4</strong></li>
-<li><strong>Payload status:</strong> Complete for the reported total; 4 rows were available and 4 are shown.</li>
-</ul>
+<p><strong>Generated:</strong> 2026-12-04 15:22:57 EST (America/New_York)</p>
+<p><strong>Live-data note:</strong> Results were computed by Robinhood when this scan ran and may change on a subsequent run. Rows are shown in the provider's live sorted order: <strong>Market cap desc</strong>.</p>
+<p><strong>Scan ID:</strong> <code>21c87468-513d-4b7f-a10f-46bada9ae605</code> <strong>Criteria:</strong> US stocks; daily 14-period RSI below 30; daily 30-period relative volume greater than 1; last price greater than $5.</p>
+<p><strong>Total matching instruments:</strong> <strong>7</strong> <strong>Rows available:</strong> <strong>7</strong></p>
 <div class="table-wrap"><table><thead><tr>
 <th>Symbol</th>
 <th>Name</th>
@@ -29,50 +24,79 @@
 <th>Relative Volume</th>
 </tr></thead><tbody>
 <tr>
+<td><a href="https://finviz.com/stock?t=GDS&amp;p=d">GDS</a></td>
+<td>GDS Holdings</td>
+<td>12.61</td>
+<td>28.66</td>
+<td>-6.59%</td>
+<td>2.628855591e+09</td>
+<td>2.873178914489e+06</td>
+<td>1.00x</td>
+</tr>
+<tr>
 <td><a href="https://finviz.com/stock?t=BSRT&amp;p=d">BSRT</a></td>
 <td>BSR Real Estate Investment Trust</td>
-<td>$8.92</td>
+<td>8.89</td>
 <td>29.88</td>
-<td>0.79%</td>
-<td>$301,726,599</td>
-<td>58,841.791392</td>
-<td>1.5066x</td>
+<td>0.45%</td>
+<td>3.01726599e+08</td>
+<td>74944.791392</td>
+<td>1.92x</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=WLCO&amp;p=d">WLCO</a></td>
+<td>Wilco 63 Corporation Class A</td>
+<td>9.855</td>
+<td>20.33</td>
+<td>-0.05%</td>
+<td>2.83475e+08</td>
+<td>800084</td>
+<td>6.36x</td>
 </tr>
 <tr>
 <td><a href="https://finviz.com/stock?t=MNSB&amp;p=d">MNSB</a></td>
 <td>MainStreet Bancshares</td>
-<td>$17.645</td>
+<td>17.56</td>
 <td>15.53</td>
-<td>-1.53%</td>
-<td>$127,544,560</td>
-<td>33,877.882036</td>
-<td>1.0565x</td>
+<td>-2.01%</td>
+<td>1.2754456e+08</td>
+<td>42648.938036</td>
+<td>1.33x</td>
 </tr>
 <tr>
 <td><a href="https://finviz.com/stock?t=RANG&amp;p=d">RANG</a></td>
 <td>Range Capital Acquisition Corp.</td>
-<td>$10.98</td>
+<td>10.98</td>
 <td>12.41</td>
 <td>0.09%</td>
-<td>$73,476,741</td>
-<td>26,033.4703</td>
-<td>25.4863x</td>
+<td>7.3476741e+07</td>
+<td>26033.4703</td>
+<td>25.49x</td>
 </tr>
 <tr>
 <td><a href="https://finviz.com/stock?t=TLIH&amp;p=d">TLIH</a></td>
 <td>Ten-League International Holdings</td>
-<td>$5.85</td>
+<td>5.65</td>
 <td>28.15</td>
-<td>-2.50%</td>
-<td>$17,642,706</td>
-<td>5,883.8273</td>
-<td>2.5234x</td>
+<td>-5.83%</td>
+<td>1.7642706e+07</td>
+<td>6211.8273</td>
+<td>2.66x</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=SATA&amp;p=d">SATA</a></td>
+<td>Strive, Inc. Variable Rate Series A Perpetual Preferred Stock</td>
+<td>76.815</td>
+<td>29.52</td>
+<td>-8.01%</td>
+<td>—</td>
+<td>781568.661342</td>
+<td>1.06x</td>
 </tr>
 </tbody></table></div>
 <h2>Interpretation</h2>
-<p>All four matching instruments have daily RSI readings below 30 alongside relative volume above 1. The returned set spans a wide range of market capitalization and includes mixed same-session price changes; the scan is a screening snapshot, not a forecast or confirmation of a reversal.</p>
-<h2>Disclaimer</h2>
-<p>Informational report only. No trading actions were taken or recommended. This job is read-only and does not place, review, cancel, or modify orders, watchlists, scans, accounts, or trading settings.</p>
+<p>The scan identifies seven stocks meeting the configured oversold-RSI, relative-volume, and price filters. Several have substantial daily declines and elevated relative volume, but these signals alone do not establish that a price reversion will occur; liquidity, catalysts, spreads, and broader market conditions may materially affect outcomes.</p>
+<p><strong>No-trading-actions disclaimer:</strong> Informational report only. No orders, reviews, cancellations, watchlists, scans, accounts, or trading settings were modified as part of this read-only run. This report is not investment advice or a recommendation to buy or sell.</p>
 <footer><a href="index.html">Robinhood report index</a> · Generated from the local Markdown report. Informational only; no trading actions.</footer>
 </body>
 </html>
