@@ -9,9 +9,11 @@
 </head>
 <body>
 <h1>High Options Volume + IV</h1>
-<p><strong>Generated:</strong> 2026-12-16T14:57:10-05:00 (America/New_York)</p>
-<p><strong>Scan ID:</strong> <code>eda429dd-7469-424e-81cd-f348900abcb4</code></p>
-<p><strong>ERROR:</strong> Capture of the completed run_scan payload was unavailable for local snapshot persistence; no stale data was used.</p>
+<p><strong>Report error (2026-12-16T16:00:00-05:00):</strong> The live <code>run_scan</code> call returned successfully, but this cron runtime did not expose a recoverable complete capture for the returned <code>data.result</code>, so the required immutable snapshot could not be saved and the renderer was not run. No stale snapshot was used.</p>
+<ul>
+<li><strong>Scan ID:</strong> <code>eda429dd-7469-424e-81cd-f348900abcb4</code></li>
+<li><strong>Error:</strong> Unable to persist the complete returned <code>run_scan</code> data.result from the current tool capture.</li>
+</ul>
 <footer><a href="index.html">Robinhood report index</a> · Generated from the local Markdown report. Informational only; no trading actions.</footer>
 </body>
 </html>
