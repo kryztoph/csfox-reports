@@ -9,8 +9,10 @@
 </head>
 <body>
 <h1>Oversold Reversion</h1>
-<p><strong>Generated:</strong> 2026-12-17T23:12:46-05:00 (America/New_York) <strong>Data:</strong> Live Robinhood scan data captured for this run. Values and ordering are provider-supplied; prices and indicators can change.</p>
-<p><strong>Scan ID:</strong> <code>21c87468-513d-4b7f-a10f-46bada9ae605</code> <strong>Criteria:</strong> US stocks; daily 14-period RSI below 30; daily 30-period relative volume greater than 1; last price greater than $5. <strong>Total matching instruments:</strong> <strong>305</strong> <strong>Payload note:</strong> The live payload was truncated or limited: 200 rows were available out of 305 matching instruments. Only the first 25 available rows are shown, in live sorted order.</p>
+<p><strong>Generated:</strong> 2026-12-18T00:16:12-05:00 (America/New_York)</p>
+<p><strong>Live-data note:</strong> This report reflects the live Robinhood saved-scan response captured at generation time. Values can change between runs.</p>
+<p><strong>Scan ID:</strong> <code>21c87468-513d-4b7f-a10f-46bada9ae605</code> <strong>Criteria:</strong> US stocks; daily 14-period RSI below 30; daily 30-period relative volume greater than 1; last price greater than $5.</p>
+<p><strong>Total matching instruments:</strong> <strong>305</strong> <strong>Rows available in payload:</strong> <strong>200</strong> <strong>Payload status:</strong> <strong>Truncated</strong> — the authoritative total is 305, but only 200 rows were available; showing the first 25 available rows in live sorted order.</p>
 <div class="table-wrap"><table><thead><tr>
 <th>Symbol</th>
 <th>Name</th>
@@ -24,9 +26,9 @@
 <tr>
 <td><a href="https://finviz.com/stock?t=CRM&amp;p=d">CRM</a></td>
 <td>Salesforce</td>
-<td>159.5</td>
+<td>159.60</td>
 <td>24.98</td>
-<td>0.16%</td>
+<td>0.23%</td>
 <td>1.2478892e+11</td>
 <td>1.0755435284718e+07</td>
 <td>1.00x</td>
@@ -54,7 +56,7 @@
 <tr>
 <td><a href="https://finviz.com/stock?t=AFL&amp;p=d">AFL</a></td>
 <td>Aflac</td>
-<td>113.2</td>
+<td>113.20</td>
 <td>29.23</td>
 <td>-0.10%</td>
 <td>5.5583941403e+10</td>
@@ -74,9 +76,9 @@
 <tr>
 <td><a href="https://finviz.com/stock?t=ADM&amp;p=d">ADM</a></td>
 <td>Archer Daniels Midland</td>
-<td>61.53</td>
+<td>61.73</td>
 <td>29.02</td>
-<td>-0.31%</td>
+<td>0.02%</td>
 <td>2.8950164449e+10</td>
 <td>3.318751298924e+06</td>
 <td>1.00x</td>
@@ -94,7 +96,7 @@
 <tr>
 <td><a href="https://finviz.com/stock?t=OTIS&amp;p=d">OTIS</a></td>
 <td>Otis Worldwide</td>
-<td>68.6</td>
+<td>68.60</td>
 <td>26.88</td>
 <td>0.42%</td>
 <td>2.6139583823e+10</td>
@@ -104,7 +106,7 @@
 <tr>
 <td><a href="https://finviz.com/stock?t=WSM&amp;p=d">WSM</a></td>
 <td>Williams-Sonoma</td>
-<td>180.3</td>
+<td>180.30</td>
 <td>28.49</td>
 <td>0.00%</td>
 <td>2.1341351472e+10</td>
@@ -134,9 +136,9 @@
 <tr>
 <td><a href="https://finviz.com/stock?t=DOW&amp;p=d">DOW</a></td>
 <td>Dow</td>
-<td>25.6</td>
+<td>25.43</td>
 <td>29.80</td>
-<td>-0.58%</td>
+<td>-1.24%</td>
 <td>1.8118764132e+10</td>
 <td>8.06525508831e+06</td>
 <td>1.00x</td>
@@ -144,9 +146,9 @@
 <tr>
 <td><a href="https://finviz.com/stock?t=LEN&amp;p=d">LEN</a></td>
 <td>Lennar</td>
-<td>66.1</td>
+<td>66.40</td>
 <td>26.40</td>
-<td>0.02%</td>
+<td>0.47%</td>
 <td>1.6580819281e+10</td>
 <td>1.6991466759317e+07</td>
 <td>1.00x</td>
@@ -264,7 +266,7 @@
 <tr>
 <td><a href="https://finviz.com/stock?t=ZION&amp;p=d">ZION</a></td>
 <td>Zions Bank</td>
-<td>55.2</td>
+<td>55.20</td>
 <td>28.98</td>
 <td>0.00%</td>
 <td>7.812587621e+09</td>
@@ -272,8 +274,10 @@
 <td>1.00x</td>
 </tr>
 </tbody></table></div>
-<p><strong>Interpretation:</strong> The scan identifies stocks meeting the configured oversold and activity filters. This is a screening snapshot, not a forecast; low RSI can persist and elevated relative volume can reflect continued selling or other event-driven activity.</p>
-<p><strong>No-trading-actions disclaimer:</strong> Informational report only. No orders, reviews, cancellations, watchlists, scans, accounts, or trading settings were modified or acted upon by this job.</p>
+<h2>Interpretation</h2>
+<p>The scan returned 305 instruments meeting the configured oversold, relative-volume, and price filters. The leading rows show the provider's live sorted order; this is descriptive screening output, not a forecast or recommendation.</p>
+<h2>Disclaimer</h2>
+<p>No trading actions were taken. This report is informational only and is not investment advice; it does not recommend buying, selling, or holding any security.</p>
 <footer><a href="index.html">Robinhood report index</a> · Generated from the local Markdown report. Informational only; no trading actions.</footer>
 </body>
 </html>
