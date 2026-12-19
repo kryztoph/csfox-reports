@@ -1,16 +1,14 @@
 COT TRADE SETUP REPORT
-Data as of: 2026-12-08
-Generated: 2026-12-12 12:01
+Data as of: 2026-12-16
+Generated: 2026-12-19 07:01
 
-Strong Bullish: 3 | Moderate Bullish: 3
-Strong Bearish: 1 | Moderate Bearish: 3
+Strong Bullish: 4 | Moderate Bullish: 4
+Strong Bearish: 0 | Moderate Bearish: 2
 
 STRONG BULLISH:
   PLATINUM (Div: 100)
-  COFFEE (Div: 99)
-  COPPER (Div: 94)
-
-STRONG BEARISH:
-  SOYBEAN MEAL (Div: 4)
+  USD/MXN (Div: 100)
+  SILVER (Div: 99)
+  COFFEE (Div: 98)
 
 © 2026 csfox.com. All rights reserved.
