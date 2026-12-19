@@ -2,7 +2,7 @@
 COT POSITION SUMMARY REPORT
 ====================================================================================================
 Data as of: 2026-12-16
-Report generated: 2026-12-19 07:01
+Report generated: 2026-12-19 12:01
 Contracts tracked: 38
 Key markets: 17
 

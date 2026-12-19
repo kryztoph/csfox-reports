@@ -1,6 +1,6 @@
 COT TRADE SETUP REPORT
 Data as of: 2026-12-16
-Generated: 2026-12-19 07:01
+Generated: 2026-12-19 12:01
 
 Strong Bullish: 4 | Moderate Bullish: 4
 Strong Bearish: 0 | Moderate Bearish: 2
