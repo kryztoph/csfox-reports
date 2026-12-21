@@ -8,11 +8,277 @@
 </style>
 </head>
 <body>
-<h1>Momentum Breakout — Error</h1>
-<p><strong>Timestamp:</strong> 2026-12-21T07:32:52.828015-05:00 (America/New_York)</p>
+<h1>Momentum Breakout</h1>
+<p><strong>Generated:</strong> 2026-12-21T08:34:48-05:00 (America/New_York)</p>
+<p><strong>Data:</strong> Robinhood scan response at retrieval time. Outside market hours, values may reflect the most recent trading session.</p>
 <p><strong>Scan ID:</strong> <code>a83f19b7-75f9-4613-ba3e-7719ab22e54d</code></p>
-<p><strong>Error:</strong> Capture failure: Robinhood MCP <code>get_scans</code> and <code>run_scan</code> returned successfully, but the live <code>data.result</code> payload could not be transferred into the required temporary JSON snapshot for the project renderer. The renderer was not run; stale report data was not used.</p>
-<p>The saved scan configuration was validated, including the custom Relative volume (30D) expression <code>dayVolume / volumeAvg(candleCount=30, candlePeriod="1d", session="all")</code>. No trading or other Robinhood mutation actions were performed.</p>
+<p><strong>Criteria:</strong> Stocks; daily change from previous close greater than 3%; volume divided by an explicit 30-day average greater than 1.5×; last price greater than $5.</p>
+<p><strong>Sort order:</strong> Market cap desc</p>
+<p><strong>Total matching instruments:</strong> <strong>50</strong></p>
+<p>Showing 25 available rows in provider order.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Symbol</th>
+<th>Name</th>
+<th>Last</th>
+<th>% Change</th>
+<th>Market Cap</th>
+<th>Volume</th>
+<th>Relative Volume (30D)</th>
+<th>Net Change</th>
+</tr></thead><tbody>
+<tr>
+<td><a href="https://finviz.com/stock?t=GOOG&amp;p=d">GOOG</a></td>
+<td>Alphabet Class C</td>
+<td>288.48</td>
+<td>3.54%</td>
+<td>3,415,505,710,000</td>
+<td>51,176,113</td>
+<td>2.09×</td>
+<td>9.87</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=GOOGL&amp;p=d">GOOGL</a></td>
+<td>Alphabet Class A</td>
+<td>292.75</td>
+<td>3.63%</td>
+<td>3,415,505,710,000</td>
+<td>59,747,167</td>
+<td>1.61×</td>
+<td>10.26</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=EFX&amp;p=d">EFX</a></td>
+<td>Equifax</td>
+<td>174.00</td>
+<td>3.81%</td>
+<td>19,468,147,238</td>
+<td>1,844,466</td>
+<td>1.52×</td>
+<td>6.39</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=EHC&amp;p=d">EHC</a></td>
+<td>Encompass Health</td>
+<td>135.56</td>
+<td>5.87%</td>
+<td>12,418,524,461</td>
+<td>1,571,920</td>
+<td>1.89×</td>
+<td>7.52</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=BSY&amp;p=d">BSY</a></td>
+<td>Bentley Systems</td>
+<td>40.00</td>
+<td>3.31%</td>
+<td>11,541,042,589</td>
+<td>8,750,961</td>
+<td>3.51×</td>
+<td>1.28</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=XPEV&amp;p=d">XPEV</a></td>
+<td>XPeng</td>
+<td>10.22</td>
+<td>9.30%</td>
+<td>8,486,990,418</td>
+<td>16,429,530</td>
+<td>1.68×</td>
+<td>0.87</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=TWST&amp;p=d">TWST</a></td>
+<td>Twist Bioscience</td>
+<td>141.48</td>
+<td>8.51%</td>
+<td>8,338,254,032</td>
+<td>4,256,533</td>
+<td>1.77×</td>
+<td>11.10</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=ZG&amp;p=d">ZG</a></td>
+<td>Zillow Class A</td>
+<td>28.07</td>
+<td>3.43%</td>
+<td>6,150,989,501</td>
+<td>1,518,712</td>
+<td>1.67×</td>
+<td>0.93</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=MRCY&amp;p=d">MRCY</a></td>
+<td>Mercury Systems</td>
+<td>91.50</td>
+<td>4.77%</td>
+<td>5,254,539,750</td>
+<td>2,198,716</td>
+<td>3.17×</td>
+<td>4.17</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=NSIT&amp;p=d">NSIT</a></td>
+<td>Insight Enterprises</td>
+<td>179.50</td>
+<td>3.24%</td>
+<td>4,788,586,723</td>
+<td>1,218,369</td>
+<td>1.96×</td>
+<td>5.64</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=TAC&amp;p=d">TAC</a></td>
+<td>Transalta</td>
+<td>15.64</td>
+<td>3.40%</td>
+<td>4,684,939,024</td>
+<td>2,344,092</td>
+<td>1.51×</td>
+<td>0.51</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=GHC&amp;p=d">GHC</a></td>
+<td>Graham Holdings</td>
+<td>1,211.10</td>
+<td>9.50%</td>
+<td>4,635,981,847</td>
+<td>75,915</td>
+<td>2.68×</td>
+<td>105.08</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=APLE&amp;p=d">APLE</a></td>
+<td>Apple Hospitality REIT</td>
+<td>19.38</td>
+<td>3.64%</td>
+<td>4,448,173,361</td>
+<td>5,986,316</td>
+<td>1.73×</td>
+<td>0.68</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=OKLO&amp;p=d">OKLO</a></td>
+<td>Oklo</td>
+<td>22.84</td>
+<td>4.34%</td>
+<td>3,948,755,570</td>
+<td>17,317,618</td>
+<td>1.80×</td>
+<td>0.95</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=GTX&amp;p=d">GTX</a></td>
+<td>Garrett Motion</td>
+<td>22.12</td>
+<td>3.90%</td>
+<td>3,841,643,660</td>
+<td>32,700,167</td>
+<td>7.61×</td>
+<td>0.83</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=PRIM&amp;p=d">PRIM</a></td>
+<td>Primoris Services</td>
+<td>74.96</td>
+<td>3.29%</td>
+<td>3,658,624,094</td>
+<td>2,883,666</td>
+<td>2.38×</td>
+<td>2.39</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=BETA&amp;p=d">BETA</a></td>
+<td>Beta Technologies</td>
+<td>16.75</td>
+<td>6.62%</td>
+<td>3,449,258,190</td>
+<td>3,494,590</td>
+<td>1.53×</td>
+<td>1.04</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=CWT&amp;p=d">CWT</a></td>
+<td>Watermark Utilities</td>
+<td>54.07</td>
+<td>11.28%</td>
+<td>3,113,666,812</td>
+<td>1,152,420</td>
+<td>2.72×</td>
+<td>5.48</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=AGLT&amp;p=d">AGLT</a></td>
+<td>Agility Robotics, Inc.</td>
+<td>14.35</td>
+<td>6.38%</td>
+<td>3,081,804,172</td>
+<td>14,516,582</td>
+<td>3.60×</td>
+<td>0.86</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=PGNY&amp;p=d">PGNY</a></td>
+<td>Progyny</td>
+<td>38.56</td>
+<td>3.82%</td>
+<td>2,675,239,408</td>
+<td>2,863,589</td>
+<td>2.46×</td>
+<td>1.42</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=XE&amp;p=d">XE</a></td>
+<td>X-Energy</td>
+<td>11.10</td>
+<td>16.70%</td>
+<td>2,612,007,654</td>
+<td>17,310,189</td>
+<td>2.30×</td>
+<td>1.59</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=IOND&amp;p=d">IOND</a></td>
+<td>Ionic Digital Inc. Class A</td>
+<td>60.99</td>
+<td>3.39%</td>
+<td>2,525,635,303</td>
+<td>1,193,465</td>
+<td>2.69×</td>
+<td>2.00</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=NHP&amp;p=d">NHP</a></td>
+<td>National Healthcare Properties</td>
+<td>17.88</td>
+<td>3.35%</td>
+<td>2,437,460,669</td>
+<td>5,169,574</td>
+<td>2.70×</td>
+<td>0.58</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=LTC&amp;p=d">LTC</a></td>
+<td>LTC Properties</td>
+<td>44.80</td>
+<td>3.70%</td>
+<td>2,411,746,433</td>
+<td>2,560,412</td>
+<td>3.51×</td>
+<td>1.60</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=LILA&amp;p=d">LILA</a></td>
+<td>Liberty Global Plc LiLAC</td>
+<td>10.88</td>
+<td>3.72%</td>
+<td>1,873,463,000</td>
+<td>769,302</td>
+<td>1.86×</td>
+<td>0.39</td>
+</tr>
+</tbody></table></div>
+<p>The scan identifies price gains accompanied by elevated trading volume; it does not predict future performance.</p>
+<p>Informational only; not investment advice. Report generation is read-only and performs no trading actions.</p>
 <footer><a href="index.html">Robinhood report index</a> · Generated from the local Markdown report. Informational only; no trading actions.</footer>
 </body>
 </html>
