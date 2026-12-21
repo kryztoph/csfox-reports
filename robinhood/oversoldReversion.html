@@ -10,12 +10,12 @@
 <body>
 <h1>Oversold Reversion</h1>
 <ul>
-<li><strong>Generated:</strong> 2026-12-21 14:31:34 EST (America/New_York)</li>
-<li><strong>Data:</strong> Live Robinhood scan results at generation time; results may change on rerun.</li>
+<li><strong>Generated:</strong> 2026-12-21 15:33:41 EST (America/New_York)</li>
+<li><strong>Data:</strong> Live Robinhood saved-scan results at generation time; values and ordering may change on rerun.</li>
 <li><strong>Scan ID:</strong> <code>21c87468-513d-4b7f-a10f-46bada9ae605</code></li>
-<li><strong>Criteria:</strong> US stocks; daily 14-period RSI below 30; daily 30-period relative volume greater than 1; last price greater than $5.</li>
-<li><strong>Sort order:</strong> Market cap descending (live returned order).</li>
-<li><strong>Total matching instruments:</strong> <strong>19</strong></li>
+<li><strong>Criteria:</strong> US stocks; daily 14-period RSI <code>&lt; 30</code>; daily 30-period relative volume <code>&gt; 1</code>; last price <code>&gt; $5</code>.</li>
+<li><strong>Sort order:</strong> Market cap descending (live provider order).</li>
+<li><strong>Total matching instruments:</strong> <strong>24</strong></li>
 </ul>
 <h2>Matches</h2>
 <div class="table-wrap"><table><thead><tr>
@@ -31,12 +31,12 @@
 <tr>
 <td><a href="https://finviz.com/stock?t=MUC&amp;p=d">MUC</a></td>
 <td>BlackRock MuniHoldings California Quality Fund</td>
-<td>$9.295</td>
+<td>$9.315</td>
 <td>29.05</td>
-<td>-0.16%</td>
+<td>0.05%</td>
 <td>$1.166326366e+09</td>
-<td>2.417930823069e+06</td>
-<td>1.85x</td>
+<td>3.002400257477e+06</td>
+<td>2.30x</td>
 </tr>
 <tr>
 <td><a href="https://finviz.com/stock?t=NRK&amp;p=d">NRK</a></td>
@@ -45,8 +45,18 @@
 <td>27.47</td>
 <td>0.66%</td>
 <td>$7.33648907e+08</td>
-<td>1.39683588257e+06</td>
-<td>1.11x</td>
+<td>1.63342904127e+06</td>
+<td>1.30x</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=VMO&amp;p=d">VMO</a></td>
+<td>Invesco Municipal Opportunity Trust</td>
+<td>$8.065</td>
+<td>29.10</td>
+<td>0.31%</td>
+<td>$5.41661345e+08</td>
+<td>895302.493685</td>
+<td>1.00x</td>
 </tr>
 <tr>
 <td><a href="https://finviz.com/stock?t=GHXI&amp;p=d">GHXI</a></td>
@@ -61,12 +71,12 @@
 <tr>
 <td><a href="https://finviz.com/stock?t=VKI&amp;p=d">VKI</a></td>
 <td>Invesco Advantage Municipal Income Trust II</td>
-<td>$7.205</td>
+<td>$7.215</td>
 <td>20.54</td>
-<td>0.21%</td>
+<td>0.35%</td>
 <td>$3.19992221e+08</td>
-<td>734612.440265</td>
-<td>1.06x</td>
+<td>912699.440265</td>
+<td>1.31x</td>
 </tr>
 <tr>
 <td><a href="https://finviz.com/stock?t=ILLU&amp;p=d">ILLU</a></td>
@@ -79,14 +89,24 @@
 <td>64.82x</td>
 </tr>
 <tr>
+<td><a href="https://finviz.com/stock?t=RFMZ&amp;p=d">RFMZ</a></td>
+<td>RiverNorth Flexible Municipal Income Fund II</td>
+<td>$11</td>
+<td>26.94</td>
+<td>-0.09%</td>
+<td>$2.68356351e+08</td>
+<td>263035.51374</td>
+<td>1.11x</td>
+</tr>
+<tr>
 <td><a href="https://finviz.com/stock?t=RMM&amp;p=d">RMM</a></td>
 <td>RiverNorth Managed Duration Municipal Income Fund</td>
-<td>$11.72</td>
+<td>$11.74</td>
 <td>23.08</td>
-<td>-0.26%</td>
+<td>-0.09%</td>
 <td>$2.31940629e+08</td>
-<td>277052.668597</td>
-<td>1.08x</td>
+<td>337995.667597</td>
+<td>1.32x</td>
 </tr>
 <tr>
 <td><a href="https://finviz.com/stock?t=KTWO&amp;p=d">KTWO</a></td>
@@ -105,7 +125,7 @@
 <td>18.90</td>
 <td>0.10%</td>
 <td>$1.99735966e+08</td>
-<td>35347.0748</td>
+<td>35397.0748</td>
 <td>3.52x</td>
 </tr>
 <tr>
@@ -115,15 +135,15 @@
 <td>17.81</td>
 <td>-0.10%</td>
 <td>$1.6949779e+08</td>
-<td>3264</td>
+<td>3265</td>
 <td>1.63x</td>
 </tr>
 <tr>
 <td><a href="https://finviz.com/stock?t=TLAC&amp;p=d">TLAC</a></td>
 <td>Three Lions Acquisition Corp.</td>
-<td>$9.87</td>
+<td>$9.89</td>
 <td>24.97</td>
-<td>0.00%</td>
+<td>0.20%</td>
 <td>$1.37800663e+08</td>
 <td>61607</td>
 <td>95.22x</td>
@@ -131,22 +151,42 @@
 <tr>
 <td><a href="https://finviz.com/stock?t=MSD&amp;p=d">MSD</a></td>
 <td>Morgan Stanley Emerging Markets Debt Fund</td>
-<td>$6.36</td>
+<td>$6.3799</td>
 <td>24.86</td>
-<td>0.47%</td>
+<td>0.79%</td>
 <td>$1.32110278e+08</td>
-<td>138241.829539</td>
-<td>1.61x</td>
+<td>156021.545964</td>
+<td>1.82x</td>
 </tr>
 <tr>
 <td><a href="https://finviz.com/stock?t=NAZ&amp;p=d">NAZ</a></td>
 <td>Nuveen Arizona Quality Municipal Income Fund</td>
-<td>$9.44</td>
+<td>$9.46</td>
 <td>23.77</td>
-<td>-1.05%</td>
+<td>-0.84%</td>
 <td>$1.27044988e+08</td>
-<td>116993.180188</td>
-<td>1.51x</td>
+<td>121423.180188</td>
+<td>1.57x</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=NMI&amp;p=d">NMI</a></td>
+<td>Nuveen Municipal High Income Fund, Inc.</td>
+<td>$8.51</td>
+<td>25.59</td>
+<td>-0.47%</td>
+<td>$1.03510688e+08</td>
+<td>174793.373561</td>
+<td>1.22x</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=RMMZ&amp;p=d">RMMZ</a></td>
+<td>RiverNorth Managed Duration Municipal Income Fund II, Inc.</td>
+<td>$12.14</td>
+<td>26.07</td>
+<td>-0.33%</td>
+<td>$1.028128e+08</td>
+<td>152587.9217</td>
+<td>1.32x</td>
 </tr>
 <tr>
 <td><a href="https://finviz.com/stock?t=ORIQ&amp;p=d">ORIQ</a></td>
@@ -155,8 +195,8 @@
 <td>22.20</td>
 <td>0.10%</td>
 <td>$9.50219e+07</td>
-<td>66579</td>
-<td>131.58x</td>
+<td>80188</td>
+<td>158.47x</td>
 </tr>
 <tr>
 <td><a href="https://finviz.com/stock?t=APAC&amp;p=d">APAC</a></td>
@@ -171,22 +211,32 @@
 <tr>
 <td><a href="https://finviz.com/stock?t=RFM&amp;p=d">RFM</a></td>
 <td>RiverNorth Flexible Municipal Income Fund</td>
-<td>$12.1</td>
+<td>$12.1044</td>
 <td>26.03</td>
-<td>0.00%</td>
+<td>0.04%</td>
 <td>$7.3957284e+07</td>
-<td>63855.8493</td>
-<td>1.45x</td>
+<td>100028.8493</td>
+<td>2.27x</td>
+</tr>
+<tr>
+<td><a href="https://finviz.com/stock?t=SWZ&amp;p=d">SWZ</a></td>
+<td>Total Return Securities Fund</td>
+<td>$5.16</td>
+<td>21.14</td>
+<td>0.58%</td>
+<td>$7.3042843e+07</td>
+<td>89386.675314</td>
+<td>1.05x</td>
 </tr>
 <tr>
 <td><a href="https://finviz.com/stock?t=NMS&amp;p=d">NMS</a></td>
 <td>Nuveen Minnesota Quality Municipal Income Fund</td>
-<td>$9.285</td>
+<td>$9.27</td>
 <td>24.68</td>
-<td>0.60%</td>
+<td>0.43%</td>
 <td>$5.9097074e+07</td>
-<td>75782.615681</td>
-<td>1.19x</td>
+<td>91428.615681</td>
+<td>1.44x</td>
 </tr>
 <tr>
 <td><a href="https://finviz.com/stock?t=MXE&amp;p=d">MXE</a></td>
@@ -205,22 +255,22 @@
 <td>29.20</td>
 <td>0.60%</td>
 <td>$3.0049765e+07</td>
-<td>8554.976654</td>
-<td>2.43x</td>
+<td>8678.976654</td>
+<td>2.46x</td>
 </tr>
 <tr>
 <td><a href="https://finviz.com/stock?t=DGNX&amp;p=d">DGNX</a></td>
 <td>Diginex Limited</td>
-<td>$9.005</td>
+<td>$10.47</td>
 <td>29.32</td>
-<td>57.98%</td>
+<td>83.68%</td>
 <td>$2.5572231e+07</td>
-<td>112041.363588</td>
-<td>3.29x</td>
+<td>1.293364816326e+06</td>
+<td>37.99x</td>
 </tr>
 </tbody></table></div>
 <h2>Interpretation</h2>
-<p>The scan identifies 19 stocks meeting the oversold RSI and elevated relative-volume conditions. The returned set is concentrated in municipal-income funds and acquisition companies, with several instruments showing unusually high relative volume. These are descriptive screening results, not a forecast or recommendation.</p>
+<p>All 24 matches meet the scan's oversold RSI and above-average relative-volume conditions. The live set is concentrated in municipal-income funds and acquisition companies, with several instruments showing unusually high relative volume. These are screening characteristics, not forecasts or recommendations.</p>
 <p><strong>No trading actions were taken. This report is informational only and is not investment advice.</strong></p>
 <footer><a href="index.html">Robinhood report index</a> · Generated from the local Markdown report. Informational only; no trading actions.</footer>
 </body>
