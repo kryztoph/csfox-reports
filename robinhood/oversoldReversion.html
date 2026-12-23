@@ -10,13 +10,13 @@
 <body>
 <h1>Oversold Reversion</h1>
 <ul>
-<li><strong>Generated:</strong> 2026-12-22 17:36 EST (America/New_York)</li>
-<li><strong>Data:</strong> Live scan results computed at call time; prices, indicators, volume, and relative volume may change on a subsequent run.</li>
+<li><strong>Generated:</strong> 2026-12-22 18:38:35 EST (America/New_York)</li>
+<li><strong>Data:</strong> Live scan results computed at execution time; values may change on a subsequent run.</li>
 <li><strong>Scan ID:</strong> <code>21c87468-513d-4b7f-a10f-46bada9ae605</code></li>
-<li><strong>Criteria:</strong> US stocks; daily 14-period RSI below 30; daily 30-period relative volume greater than 1; last price greater than $5.</li>
-<li><strong>Sort order:</strong> Market cap descending (live provider order).</li>
+<li><strong>Criteria:</strong> US stocks; daily 14-period RSI &lt; 30; daily 30-period relative volume &gt; 1; last price &gt; $5.</li>
+<li><strong>Sort order:</strong> Market cap descending (as returned by the scan).</li>
 <li><strong>Total matching instruments:</strong> <strong>80</strong></li>
-<li><strong>Rows available:</strong> <strong>80</strong>; showing the first 25 rows in live sorted order.</li>
+<li><strong>Rows shown:</strong> First 25 of 80. The MCP payload returned 80 rows; it was not truncated.</li>
 </ul>
 <div class="table-wrap"><table><thead><tr>
 <th>Symbol</th>
@@ -55,17 +55,17 @@
 <td>29.69</td>
 <td>2.74%</td>
 <td>2.4708150081e+10</td>
-<td>3.858276399853e+06</td>
+<td>3.858362399853e+06</td>
 <td>1.71x</td>
 </tr>
 <tr>
 <td><a href="https://finviz.com/stock?t=BJ&amp;p=d">BJ</a></td>
 <td>BJs</td>
-<td>96.17</td>
+<td>96.31</td>
 <td>29.79</td>
-<td>2.81%</td>
+<td>2.96%</td>
 <td>1.1884874181e+10</td>
-<td>1.980735756308e+06</td>
+<td>1.980837756308e+06</td>
 <td>1.13x</td>
 </tr>
 <tr>
@@ -85,7 +85,7 @@
 <td>20.54</td>
 <td>0.78%</td>
 <td>8.908554807e+09</td>
-<td>1.291321096638e+06</td>
+<td>1.291322096638e+06</td>
 <td>1.13x</td>
 </tr>
 <tr>
@@ -115,7 +115,7 @@
 <td>29.66</td>
 <td>-1.48%</td>
 <td>7.9388551e+09</td>
-<td>1.043596969212e+06</td>
+<td>1.043609969212e+06</td>
 <td>1.21x</td>
 </tr>
 <tr>
@@ -145,7 +145,7 @@
 <td>29.40</td>
 <td>1.68%</td>
 <td>6.872320638e+09</td>
-<td>2.86627750455e+06</td>
+<td>2.86630750455e+06</td>
 <td>1.14x</td>
 </tr>
 <tr>
@@ -165,7 +165,7 @@
 <td>29.27</td>
 <td>0.83%</td>
 <td>4.634458945e+09</td>
-<td>1.585458503254e+06</td>
+<td>1.585462503254e+06</td>
 <td>1.29x</td>
 </tr>
 <tr>
@@ -231,12 +231,12 @@
 <tr>
 <td><a href="https://finviz.com/stock?t=KBH&amp;p=d">KBH</a></td>
 <td>KB Home</td>
-<td>37.0749</td>
+<td>37.19</td>
 <td>26.19</td>
-<td>-1.66%</td>
+<td>-1.35%</td>
 <td>2.465751827e+09</td>
-<td>3.144619743211e+06</td>
-<td>1.40x</td>
+<td>3.170739950917e+06</td>
+<td>1.42x</td>
 </tr>
 <tr>
 <td><a href="https://finviz.com/stock?t=BOH&amp;p=d">BOH</a></td>
@@ -271,17 +271,17 @@
 <tr>
 <td><a href="https://finviz.com/stock?t=BHF&amp;p=d">BHF</a></td>
 <td>Brighthouse Financial</td>
-<td>26.01</td>
+<td>26.03</td>
 <td>27.64</td>
-<td>-6.17%</td>
+<td>-6.10%</td>
 <td>1.61436897e+09</td>
-<td>2.860917246639e+06</td>
+<td>2.861520246639e+06</td>
 <td>1.14x</td>
 </tr>
 </tbody></table></div>
 <h2>Interpretation</h2>
-<p>The scan identifies 80 stocks meeting the configured oversold and relative-volume conditions. The leading rows span financials, consumer, energy, and technology names; the screen is a descriptive snapshot of the configured signals, not a forecast or recommendation.</p>
-<p><strong>No trading actions were taken.</strong> This report is informational only and is not investment advice. Do not treat scan membership as a buy or sell instruction.</p>
+<p>The scan identifies 80 instruments meeting the defined oversold, relative-volume, price, and US-stock filters. The leading matches span multiple sectors, with RSI values below 30 and generally modestly elevated relative volume; this is a screening snapshot, not a forecast or signal of a likely rebound.</p>
+<p><strong>No trading actions were taken. This report is informational only and is not investment advice.</strong></p>
 <footer><a href="index.html">Robinhood report index</a> · Generated from the local Markdown report. Informational only; no trading actions.</footer>
 </body>
 </html>
