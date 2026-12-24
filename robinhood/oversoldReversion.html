@@ -9,14 +9,11 @@
 </head>
 <body>
 <h1>Oversold Reversion</h1>
-<ul>
-<li><strong>Generated:</strong> 2026-12-24 13:19:30 EST (America/New_York)</li>
-<li><strong>Data status:</strong> Live scan results from Robinhood MCP at generation time. Values can change on rerun.</li>
-<li><strong>Scan ID:</strong> <code>21c87468-513d-4b7f-a10f-46bada9ae605</code></li>
-<li><strong>Criteria:</strong> US stocks; daily 14-period RSI <code>&lt; 30</code>; daily 30-period relative volume <code>&gt; 1</code>; last price <code>&gt; $5</code>.</li>
-<li><strong>Sort order:</strong> Market cap descending (the saved scan's live sort order).</li>
-<li><strong>Total matching instruments:</strong> <strong>14</strong></li>
-</ul>
+<p><strong>Generated:</strong> 2026-12-24 14:21:26 EST (America/New_York)</p>
+<p><strong>Live-data note:</strong> This report is a point-in-time snapshot from Robinhood's live saved-scan execution. Results can change on rerun.</p>
+<p><strong>Scan ID:</strong> <code>21c87468-513d-4b7f-a10f-46bada9ae605</code></p>
+<p><strong>Criteria:</strong> US stocks; daily 14-period RSI below 30; daily 30-period relative volume greater than 1; last price greater than $5. Results are sorted by <strong>Market cap desc</strong> as returned by the scan.</p>
+<p><strong>Total matching instruments:</strong> <strong>14</strong></p>
 <p>All 14 matching instruments were available in the payload; the report displays the first 25 (therefore all available rows). No payload truncation was indicated.</p>
 <div class="table-wrap"><table><thead><tr>
 <th>Symbol</th>
@@ -45,8 +42,8 @@
 <td>20.55</td>
 <td>-14.65%</td>
 <td>1.072535407e+09</td>
-<td>555421.377547</td>
-<td>1.0000x</td>
+<td>555703.377547</td>
+<td>1.0005x</td>
 </tr>
 <tr>
 <td><a href="https://finviz.com/stock?t=RRBI&amp;p=d">RRBI</a></td>
@@ -71,12 +68,12 @@
 <tr>
 <td><a href="https://finviz.com/stock?t=XIFR&amp;p=d">XIFR</a></td>
 <td>XPLR Infrastructure</td>
-<td>$10.78</td>
+<td>$10.774</td>
 <td>29.02</td>
-<td>95.64%</td>
+<td>95.54%</td>
 <td>5.194431e+08</td>
-<td>2.7502310434774e+07</td>
-<td>2.5600x</td>
+<td>2.7802490214944e+07</td>
+<td>2.5879x</td>
 </tr>
 <tr>
 <td><a href="https://finviz.com/stock?t=PCB&amp;p=d">PCB</a></td>
@@ -115,8 +112,8 @@
 <td>26.74</td>
 <td>33.79%</td>
 <td>1.70220218e+08</td>
-<td>64413.413471</td>
-<td>1.2055x</td>
+<td>64651.413471</td>
+<td>1.2099x</td>
 </tr>
 <tr>
 <td><a href="https://finviz.com/stock?t=TTRX&amp;p=d">TTRX</a></td>
@@ -135,8 +132,8 @@
 <td>28.21</td>
 <td>1.16%</td>
 <td>1.54607379e+08</td>
-<td>10269.946679</td>
-<td>2.0673x</td>
+<td>10419.250278</td>
+<td>2.0973x</td>
 </tr>
 <tr>
 <td><a href="https://finviz.com/stock?t=TLAC&amp;p=d">TLAC</a></td>
@@ -170,8 +167,8 @@
 </tr>
 </tbody></table></div>
 <h2>Interpretation</h2>
-<p>The scan identifies 14 stocks meeting the configured oversold, elevated-relative-volume, and price filters. RSI readings range from deeply oversold to just below 30, while the live price changes and liquidity metrics vary materially across the set. These are screening characteristics, not a forecast or recommendation.</p>
-<p><strong>No trading actions were taken. This report is informational only and is not investment advice.</strong></p>
+<p>The scan identifies 14 stocks with RSI readings below 30 alongside above-average daily relative volume and prices above $5. The returned set spans a wide range of market capitalizations and price changes; the scan conditions alone do not establish cause, persistence, liquidity, or reversal likelihood.</p>
+<p><strong>No trading actions were taken. This report is informational only and is not investment advice or a recommendation to buy or sell any security.</strong></p>
 <footer><a href="index.html">Robinhood report index</a> · Generated from the local Markdown report. Informational only; no trading actions.</footer>
 </body>
 </html>
