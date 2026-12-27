@@ -9,8 +9,10 @@
 </head>
 <body>
 <h1>Unusual Options Activity</h1>
-<p><strong>Generated:</strong> 2026-12-27 00:15:26 EST (America/New_York) <strong>Data source:</strong> Live Robinhood market data. Results are computed when this scan runs and may change on rerun.</p>
-<p><strong>Scan ID:</strong> <code>7a64f23e-511b-4b62-b3b5-b5c2a239c865</code> <strong>Criteria:</strong> US stocks with relative options volume greater than 2x the 30-day daily average, sorted by implied volatility descending. <strong>Sort order:</strong> Implied volatility descending. <strong>Total matching instruments:</strong> <strong>8</strong></p>
+<p><strong>Generated:</strong> 2026-12-27 01:18:29 EST (-0500)</p>
+<p><strong>Data source:</strong> Live Robinhood market data. Values reflect the scan at generation time and may change on rerun.</p>
+<p><strong>Scan ID:</strong> <code>7a64f23e-511b-4b62-b3b5-b5c2a239c865</code> <strong>Criteria:</strong> US stocks (<code>Asset type = STOCK</code>) with relative options volume greater than 2x the 30-day daily average, sorted by implied volatility descending. <strong>Total matching instruments:</strong> 8</p>
+<h2>Results</h2>
 <div class="table-wrap"><table><thead><tr>
 <th>Symbol</th>
 <th>Name</th>
@@ -52,7 +54,7 @@
 <td>1.67063072e+08</td>
 <td>1.393231056522e+06</td>
 <td>0.999999968793404x</td>
-<td>2.3460576831927192x</td>
+<td>2.3460576831927194x</td>
 <td>205.00%</td>
 </tr>
 <tr>
@@ -112,8 +114,8 @@
 </tr>
 </tbody></table></div>
 <h2>Interpretation</h2>
-<p>This scan identifies US stocks whose current daily options volume is more than twice their average daily options volume over the prior 30-day period. The results are ordered by implied volatility, a market-derived measure of expected price variability embedded in option prices. The table also provides the latest stock price, price change, market capitalization, share volume, relative share volume, and relative options volume for context. These metrics describe unusual activity and volatility; they do not indicate the direction or quality of a potential trade.</p>
-<p>This report is informational only and does not place trades.</p>
+<p>This scan identifies US stocks whose current daily options volume is more than twice their 30-day daily average, then orders matching instruments by implied volatility from highest to lowest. Relative volume compares current activity with its historical average; implied volatility is the options market's quoted estimate of expected price variability. These measures describe current market activity and expectations; they do not indicate a directional outcome or constitute a trade recommendation.</p>
+<p><strong>Informational only:</strong> This report does not place trades or modify any Robinhood account, order, watchlist, scan, or setting.</p>
 <footer><a href="index.html">Robinhood report index</a> · Generated from the local Markdown report. Informational only; no trading actions.</footer>
 </body>
 </html>
