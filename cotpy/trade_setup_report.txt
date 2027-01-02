@@ -1,13 +1,12 @@
 COT TRADE SETUP REPORT
-Data as of: 2026-12-21
-Generated: 2026-12-26 12:01
+Data as of: 2026-12-28
+Generated: 2027-01-02 07:01
 
-Strong Bullish: 3 | Moderate Bullish: 3
-Strong Bearish: 0 | Moderate Bearish: 2
+Strong Bullish: 2 | Moderate Bullish: 5
+Strong Bearish: 0 | Moderate Bearish: 0
 
 STRONG BULLISH:
-  USD/MXN (Div: 100)
-  PLATINUM (Div: 99)
-  SILVER (Div: 99)
+  USD/MXN (Div: 99)
+  PLATINUM (Div: 98)
 
 © 2026 csfox.com. All rights reserved.
